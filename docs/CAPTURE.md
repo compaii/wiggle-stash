@@ -44,3 +44,29 @@ Generation changes only selected data files and never publishes. Use the install
 Tests verify exact Unicode/line-ending retention, persistent retrieval, idempotent retry after later writes, stale concurrent writers, preserved corrections, immutable revisions, source-summary migration, unsafe link rejection, private default/public refusal and package parity. Browser checks qualify deep links, search, literal/summary labels, edition state and mobile navigation.
 
 The CLI is a foreground operator mechanism, not an automatic chat interceptor. Files/audio, generated readings, cheap delta and Nexus handoff are separate issues. No AI-memory import or cross-being pooling is introduced.
+
+## Delegated conversational bookmark intake
+
+A human may explicitly select a stream of supplied links for bounded relevance
+review and delegate choosing or creating meaningful bags. Apply that direction
+to the supplied references without asking for a destination on every message;
+ordinary conversation remains outside capture. Reuse an appropriate existing
+bag before creating another. Preserve the original shared URL, normalized
+source identity, author/publication date, retrieval date/backend and actual
+coverage. Unknown bookmark-save dates stay unknown.
+
+Keep a brief dated assessment for each selected item, including rejection or
+deferral: what it is, why it connects, chosen bag, supporting source checks and
+limits. Retain the assessment separately from the raw original and identify
+cross-bag/project connections as assistant interpretations. The private operator
+work record locates these selected assessments for later retrieval. Do not
+present a preliminary review as a full generated bag reading, a replicated
+result or a living-research update. Current captures remain bag-local; this
+workflow does not implement shared object identity or the imports in issue9.
+
+Use one bounded source acquisition per selected reference and retain the
+necessary original text/evidence. Expand into long video review, paid jobs,
+installation, whole-account imports or downstream research generation only
+when selected. Preserve the existing reader audience and package parity when
+publishing the updated edition. No watcher, timer or background attention is
+implied by this conversational delegation.
