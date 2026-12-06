@@ -1,10 +1,14 @@
 # Wiggle Stash operator instructions
 
+A new session receiving a link, video or bookmark follows [the intake procedure](docs/CAPTURE.md#intake-procedure-for-a-supplied-link-or-video) directly; it needs no history.
+
 Read README.md, ROADMAP.md and the owning issue before changes. Reuse the current checkout and Python standard-library store. The repository owns implementation; the linked Daimon Field decision owns cross-project coordination.
 
 Humans maintain bags by conversation. Do not add code editors, command forms or selected-files controls to their reading surface. Preserve the selected Star Trek / Resonancia direction and useful navigation.
 
 Capture only material the human explicitly selects. Ordinary conversation or a related project does not automatically enter a bag. Resolve the intended bag ID with `python3 -m wiggle_stash list`. An explicit human delegation may authorize choosing an appropriate existing bag or creating a meaningful new one for supplied bookmarks; use that delegation without asking again for every URL. Without such delegation, clarify an ambiguous destination rather than choosing silently. Keep exact bytes/wording and author/source attribution. Mark a supplied summary as `summary`; an assistant interpretation is a future separate reading, not a human original.
+
+For videos Nicolás sends for review, use Agent Reach and the configured YouTube route to read the full timed transcript from opening to closing. Report any missing source coverage. Follow up substantive claims and references with primary sources, then record the findings, timestamped evidence and explicit connections in the appropriate bag or owning project record within the selected audience. Prefer a useful written synthesis and source links over duplicating third-party captions.
 
 The supported foreground commands are `create`, `capture`, `correct`, `attach`, `annotate`, `record-reading`, `readings`, `reading`, `prepare-visit`, `retain-visit`, `visits`, `archive`, `restore`, `custody`, `delta`, `register-source`, `register-memory`, `register-discovery`, `retire`, `show`, `list`, `import-edition` and `export-edition`. Consult `--help`, docs/MEDIA.md and docs/READING-RECIPE.md. A selected message/material gives an operation its stable ID; retries reuse that ID. Read the current version before mutation and supply `--expected-revision`. Reconcile conflicts rather than silently overwriting another writer. A correction preserves entry ID and original capture time; earlier wording remains retrievable by revision.
 

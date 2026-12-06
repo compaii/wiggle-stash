@@ -2,6 +2,10 @@
 
 The [umbrella issue](https://github.com/compaii/wiggle-stash/issues/1) tracks completion. Issues own current status and acceptance evidence; this file records the delivery order selected with Nicolás on 2026-10-12 and revised on 2026-10-13: finish the standalone Stash before returning to Nexus.
 
+The [December conversational intake draft](docs/CONVERSATIONAL-INTAKE-ROADMAP.md)
+connects these milestones to the actual capture, review and recovery workflow
+and proposes how A2UI, A2A and Craft Anything fit.
+
 ## Next selected milestone — First traceable bag intake
 
 Defined on 2026-10-15 following Nicolás's request for a concrete next milestone. The [Field milestone](https://github.com/orgs/AlterMundi/projects/13?pane=issue&itemId=272107135) owns its cross-repository acceptance and current coordination state; the [Field entry](https://github.com/orgs/AlterMundi/projects/13?pane=issue&itemId=272042885) links it from the shared plan.

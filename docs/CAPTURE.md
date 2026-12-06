@@ -70,3 +70,52 @@ installation, whole-account imports or downstream research generation only
 when selected. Preserve the existing reader audience and package parity when
 publishing the updated edition. No watcher, timer or background attention is
 implied by this conversational delegation.
+
+
+## Intake procedure for a supplied link or video
+
+This is the procedure practiced since 2026-11-03 and written down on
+2026-12-06 so that a new session on any harness can apply it without
+reconstructing it from history. Nicolás's standing delegation (2026-11-03):
+links he sends to the Wiggle Stash conversation are bookmarks to assess for
+relevance; connect each one with an existing bag or create a meaningful new one.
+
+1. **Resolve the bag.** `python3 -m wiggle_stash list` from the repository root
+   (or `PYTHONPATH=<repo>` when a script imports `wiggle_stash`). Reuse an
+   existing bag before creating one. Store: `~/.local/share/wiggle-stash`.
+2. **Acquire the source once, completely.** For YouTube follow the Agent Reach
+   YouTube reference: yt-dlp first; if it hits the bot/login check, open the
+   video in the receiving WebBridge browser (see the capability map's
+   `webbridge-operations.md`), click the visible *Show transcript* control and
+   read every rendered `transcript-segment-view-model` cue. On 2026-12-06 this
+   worked signed out (93 cues, 0:00–12:12). Close only the tab you opened.
+   For X use the post text route used in earlier intakes; for other pages a
+   bounded reader fetch. Record coverage and every failed route.
+3. **Check primary sources** for the substantive claims and referenced projects
+   (repositories, papers, official pages). Keep the presenter's figures
+   attributed to the presenter.
+4. **Capture** with stable IDs derived from the source (`youtube-<id>`,
+   `x-<status id>`, `instagram-<code>`): the link entry, plus a literal note
+   with Nicolás's own words when he says why it matters. Never capture
+   CompAII's interpretation as a human original.
+5. **Assess** in `operations/<source>-<id>-<yyyymmdd>/assessment.json` (private,
+   ignored by Git): coverage, decision and bag, timestamped findings,
+   connections to other bags and projects labelled as interpretation, limits,
+   sources. Keep raw acquisition evidence alongside (`browser-source.json`).
+   A declined item also keeps a brief dated assessment.
+6. **Publish the selected reader edition** with the unchanged audience: read the
+   served `bags.json` first and compare every bag with the canonical store.
+   A bag whose canonical revision is newer than the served one is pending
+   publication; include it only when it is selected material for the same
+   audience and say so in the reply. Generate the edition, reuse the served
+   reader assets, publish with `daimon-home publish ... --id wiggle-stash-shared
+   --reuse-identical` and the bag audience, then read back `bags.json` and the
+   changed `raw/<bag>.json` and require byte parity. The most recent
+   `operations/*/publish.py` is a working template.
+7. **Record** one dated line in `operations/record.md`.
+8. **Reply** briefly in Nicolás's language: the bag it went to, what the item is,
+   a timestamped link to the most useful moment, the connections that matter,
+   and any coverage gap. Give the viewer link only when he asks to see it.
+
+Expensive follow-ups (installing or running a tool, long research, messages to
+other topics) are proposed, not launched.
