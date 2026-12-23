@@ -1,5 +1,7 @@
 # Wiggle Stash operator instructions
 
+Read [NORTE.md](NORTE.md), this project's map, before planning, reviewing or ruling on work here.
+
 A new session receiving a link, video or bookmark follows [the intake procedure](docs/CAPTURE.md#intake-procedure-for-a-supplied-link-or-video) directly; it needs no history.
 
 Read README.md, ROADMAP.md and the owning issue before changes. Reuse the current checkout and Python standard-library store. The repository owns implementation; the linked Daimon Field decision owns cross-project coordination.
