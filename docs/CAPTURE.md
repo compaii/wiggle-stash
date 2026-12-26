@@ -83,12 +83,14 @@ relevance; connect each one with an existing bag or create a meaningful new one.
 1. **Resolve the bag.** `python3 -m wiggle_stash list` from the repository root
    (or `PYTHONPATH=<repo>` when a script imports `wiggle_stash`). Reuse an
    existing bag before creating one. Store: `~/.local/share/wiggle-stash`.
-2. **Acquire the source once, completely.** For YouTube follow the Agent Reach
-   YouTube reference: yt-dlp first; if it hits the bot/login check, open the
-   video in the receiving WebBridge browser (see the capability map's
-   `webbridge-operations.md`), click the visible *Show transcript* control and
-   read every rendered `transcript-segment-view-model` cue. On 2026-12-06 this
-   worked signed out (93 cues, 0:00–12:12). Close only the tab you opened.
+2. **Acquire the source once, completely.** For YouTube start with
+   `python3 tools/youtube_transcript.py URL --out FILE`: it reads the captions
+   from the page and downloads no video. Do not try yt-dlp first; itaca is
+   refused with a bot check every time. Load the page once and keep the file:
+   on 2026-12-26 repeated loads brought up YouTube's "unusual traffic" page.
+   If it appears, stop, say what is missing and leave the video for later.
+   Title, description and chapters are also in the public page's HTML.
+   Compare the last cue with the video's length and report any gap.
    For X use the post text route used in earlier intakes; for other pages a
    bounded reader fetch. Record coverage and every failed route.
 3. **Check primary sources** for the substantive claims and referenced projects
