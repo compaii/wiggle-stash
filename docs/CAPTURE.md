@@ -84,14 +84,19 @@ relevance; connect each one with an existing bag or create a meaningful new one.
    (or `PYTHONPATH=<repo>` when a script imports `wiggle_stash`). Reuse an
    existing bag before creating one. Store: `~/.local/share/wiggle-stash`.
 2. **Acquire the source once, completely.** For YouTube start with
-   `python3 tools/youtube_transcript.py URL --out FILE`. It downloads no video.
-   It asks the Gemini API first (Google's own route, no traffic check, billed to
-   Nicolás's monthly credits) and goes to the captions on the page only when
-   that fails. The status line names the route: say in the entry which one it
-   was, and check names and figures of a Gemini transcript against a source.
+   the shared `agent-reach` skill (guide: its `references/video.md`; on itaca it
+   is in `~/.agents/skills/agent-reach`). From the skill's directory,
+   `python3 scripts/youtube_transcript.py URL --out FILE` gives all the words.
+   When something has to be seen, ask
+   `python3 scripts/watch_video.py URL_OR_FILE "QUESTION"`, with `--from` and
+   `--to` when the stretch is known. Gemini use is billed to Nicolás's account.
+   The status line names the transcript's route: say in the entry which one it
+   was and whether the images were watched, and check names and figures of a
+   Gemini reading against a source. Exit code 3 means marked gaps: search the
+   title plus "transcript" for a published text, or report what is missing.
    Do not try yt-dlp; itaca is refused every time. If the page shows YouTube's
-   "unusual traffic" check, stop, say what is missing and leave the video for
-   later.
+   "unusual traffic" check (exit code 2), stop, say what is missing and leave
+   the video for later. A fault in these scripts is fixed in the skill, not here.
    Title, description and chapters are also in the public page's HTML.
    Compare the last cue with the video's length and report any gap.
    For X use the post text route used in earlier intakes; for other pages a
