@@ -84,11 +84,14 @@ relevance; connect each one with an existing bag or create a meaningful new one.
    (or `PYTHONPATH=<repo>` when a script imports `wiggle_stash`). Reuse an
    existing bag before creating one. Store: `~/.local/share/wiggle-stash`.
 2. **Acquire the source once, completely.** For YouTube start with
-   `python3 tools/youtube_transcript.py URL --out FILE`: it reads the captions
-   from the page and downloads no video. Do not try yt-dlp first; itaca is
-   refused with a bot check every time. Load the page once and keep the file:
-   on 2026-12-26 repeated loads brought up YouTube's "unusual traffic" page.
-   If it appears, stop, say what is missing and leave the video for later.
+   `python3 tools/youtube_transcript.py URL --out FILE`. It downloads no video.
+   It asks the Gemini API first (Google's own route, no traffic check, billed to
+   Nicolás's monthly credits) and goes to the captions on the page only when
+   that fails. The status line names the route: say in the entry which one it
+   was, and check names and figures of a Gemini transcript against a source.
+   Do not try yt-dlp; itaca is refused every time. If the page shows YouTube's
+   "unusual traffic" check, stop, say what is missing and leave the video for
+   later.
    Title, description and chapters are also in the public page's HTML.
    Compare the last cue with the video's length and report any gap.
    For X use the post text route used in earlier intakes; for other pages a
